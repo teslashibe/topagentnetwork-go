@@ -7,7 +7,7 @@
 // sessionV5, alertsForCurrentUser, messageBroadcasts, etc.) and 139
 // mutations.
 //
-// Authentication
+// # Authentication
 //
 // TAN's web app authenticates via a Next.js /api/login proxy that
 // sets opaque first-party session cookies on topagentnetwork.app.

@@ -3,8 +3,8 @@ package mcp
 import (
 	"context"
 
-	tan "github.com/teslashibe/topagentnetwork-go"
 	"github.com/teslashibe/mcptool"
+	tan "github.com/teslashibe/topagentnetwork-go"
 )
 
 // QueryInput is the typed input for topagentnetwork_query.

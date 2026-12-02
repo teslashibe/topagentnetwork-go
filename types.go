@@ -40,8 +40,8 @@ type GraphQLRequest struct {
 
 // GraphQLResponse mirrors the standard GraphQL response envelope.
 type GraphQLResponse struct {
-	Data   map[string]any   `json:"data,omitempty"`
-	Errors []GraphQLError   `json:"errors,omitempty"`
+	Data   map[string]any `json:"data,omitempty"`
+	Errors []GraphQLError `json:"errors,omitempty"`
 }
 
 // GraphQLError is one entry in a GraphQL `errors` array.
